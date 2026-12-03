@@ -101,3 +101,11 @@ Usuário aprovou a evolução visual de Explore a casa na V05.10 e solicitou som
 
 ## Checkpoint V05.11 — demonstração ao cliente (03/12/2026)
 O usuário solicitou consolidar a documentação, versionar no Git e publicar um link para avaliação pelo cliente. A autorização limita-se à preparação de uma demonstração, não ao lançamento comercial definitivo. A composição V05.10 foi elogiada; o efeito de sobreposição de capítulos V05.11 foi entregue e ainda não recebeu confirmação visual específica. Manter uma foto principal e duas secundárias iguais, sem sobreposição entre fotografias; os capítulos completos se cobrem durante a rolagem, com reversão e alternativa sem movimento. Preservar identidade, stack, mídias e demais seções. Reserva é interface demonstrativa, sem disponibilidade, envio ou pagamento. Feedbacks, contato, mídia regional definitiva, direitos de publicação dos materiais e QA integral continuam pendentes. Manter noindex (não é controle de acesso). A publicação depende da verificação local do build React/GSAP e da autorização de uso público das mídias. Não redistribuir arquivos de fonte em repositórios; usar a cópia oficial do usuário apenas como webfont no site, conforme FFL. Referências e gravações não são assets de produção. Consultar `docs/PUBLICACAO-V05.11.md` na raiz. V06 permanece bloqueada.
+
+## Hotfix de reproducao mobile
+
+- Tratamento de bloqueios de autoplay.
+- Reproducao manual sob demanda.
+- Preservacao do movimento reduzido.
+- Nenhuma nova dependencia.
+- Validacao em dispositivos fisicos pendente.

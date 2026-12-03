@@ -155,7 +155,80 @@ export function attachExperience(root:HTMLElement, binder?:MotionBinder){
  const regional=q<HTMLImageElement>('#regional-image'),regionalFallback=q('#regional-fallback');
  let triedRemote=false;const regionError=()=>{if(!triedRemote){triedRemote=true;regional.src='https://upload.wikimedia.org/wikipedia/commons/2/2a/Praia_de_Jacum%C3%A3.jpg';return;}regional.hidden=true;regionalFallback.hidden=false;};on(regional,'error',regionError);
  if(regional.complete&&!regional.naturalWidth)regionError();
- function syncVideos(){videos.forEach(v=>{if(!paused&&!reduced.matches&&visible.has(v)&&!document.hidden){if(!v.getAttribute('src'))v.src=v.dataset.src!;v.play().catch(()=>{/* poster remains available */});}else v.pause();});}
+
+ const blocked = new Set<HTMLVideoElement>();
+ const pending = new Set<HTMLVideoElement>();
+ const playButton = document.createElement('button');
+
+ playButton.type = 'button';
+ playButton.className = 'mobile-video-play';
+ playButton.textContent = '▶ Reproduzir vídeos';
+ playButton.hidden = true;
+ root.append(playButton);
+ cleanup.push(() => playButton.remove());
+
+ const canPlay = (v: HTMLVideoElement) =>
+   !destroyed && motionAllowed() &&
+   visible.has(v) && !document.hidden;
+
+ function refreshButton() {
+   playButton.hidden = !videos.some(
+     v => canPlay(v) && blocked.has(v)
+   );
+ }
+
+ videos.forEach(v => {
+   v.defaultMuted = true;
+   v.muted = true;
+   v.playsInline = true;
+   v.setAttribute('muted', '');
+   v.setAttribute('playsinline', '');
+
+   on(v, 'playing', () => {
+     blocked.delete(v);
+     refreshButton();
+   });
+   on(v, 'pause', () => {
+     if (canPlay(v) && v.paused && !v.ended) {
+       blocked.add(v);
+       refreshButton();
+     }
+   });
+ });
+
+ function tryPlay(v: HTMLVideoElement, manual = false) {
+   if (!canPlay(v) || pending.has(v) ||
+       (!manual && blocked.has(v))) return;
+
+   v.muted = true;
+   if (!v.getAttribute('src')) v.src = v.dataset.src!;
+
+   pending.add(v);
+   v.play().then(() => blocked.delete(v))
+   .catch((error: unknown) => {
+     if (canPlay(v) &&
+         (error as DOMException)?.name !== 'AbortError') {
+       blocked.add(v);
+     }
+   }).finally(() => {
+     pending.delete(v);
+     if (!destroyed) refreshButton();
+   });
+ }
+
+ function syncVideos() {
+   videos.forEach(v => {
+     if (canPlay(v)) {
+       if (v.paused) tryPlay(v);
+     } else v.pause();
+   });
+   refreshButton();
+ }
+
+ on(playButton, 'click', () => {
+   videos.filter(canPlay).forEach(v => tryPlay(v,true));
+ });
+
  const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{const v=e.target as HTMLVideoElement;if(e.isIntersecting)visible.add(v);else visible.delete(v);});syncVideos();},{threshold:.15});videos.forEach(v=>observer.observe(v));
  on(document,'visibilitychange',syncVideos);
  function updateToggles(){root.classList.toggle('menu-motion-disabled',!motionAllowed());if(!motionAllowed()){settleMenu();stopText();stopPhotos();stopAir();}toggles.forEach(b=>{b.disabled=reduced.matches;b.setAttribute('aria-pressed',String(paused||reduced.matches));b.textContent=reduced.matches?'Movimento reduzido':paused?'Retomar movimento':'Pausar movimento';});}
