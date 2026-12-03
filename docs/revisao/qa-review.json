@@ -1,0 +1,62 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "conversion_toggle": "passed",
+    "disabled_actions": 2,
+    "escape_focus": "passed",
+    "region_network_failure_fallback": "passed",
+    "overflow": "none",
+    "pageerrors": []
+  },
+  {
+    "viewport": [
+      1280,
+      800
+    ],
+    "conversion_toggle": "passed",
+    "disabled_actions": 2,
+    "escape_focus": "passed",
+    "region_network_failure_fallback": "passed",
+    "overflow": "none",
+    "pageerrors": []
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "conversion_toggle": "passed",
+    "disabled_actions": 2,
+    "escape_focus": "passed",
+    "region_network_failure_fallback": "passed",
+    "overflow": "none",
+    "pageerrors": []
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "conversion_toggle": "passed",
+    "disabled_actions": 2,
+    "escape_focus": "passed",
+    "region_network_failure_fallback": "passed",
+    "overflow": "none",
+    "pageerrors": []
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "conversion_toggle": "passed",
+    "disabled_actions": 2,
+    "escape_focus": "passed",
+    "region_network_failure_fallback": "passed",
+    "overflow": "none",
+    "pageerrors": []
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "open_close": "pass",
+    "hover": "pass",
+    "focus_escape": "pass",
+    "rapid_toggle": "pass",
+    "anchor": "pass",
+    "outside_click": "pass",
+    "reduced_motion": "pass",
+    "overflow": "none",
+    "errors": []
+  },
+  {
+    "viewport": [
+      1280,
+      800
+    ],
+    "open_close": "pass",
+    "hover": "pass",
+    "focus_escape": "pass",
+    "rapid_toggle": "pass",
+    "anchor": "pass",
+    "outside_click": "pass",
+    "reduced_motion": "pass",
+    "overflow": "none",
+    "errors": []
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "open_close": "pass",
+    "hover": "pass",
+    "focus_escape": "pass",
+    "rapid_toggle": "pass",
+    "anchor": "pass",
+    "outside_click": "pass",
+    "reduced_motion": "pass",
+    "overflow": "none",
+    "errors": []
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "open_close": "pass",
+    "hover": "pass",
+    "focus_escape": "pass",
+    "rapid_toggle": "pass",
+    "anchor": "pass",
+    "outside_click": "pass",
+    "reduced_motion": "pass",
+    "overflow": "none",
+    "errors": []
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "open_close": "pass",
+    "hover": "touch",
+    "focus_escape": "pass",
+    "rapid_toggle": "pass",
+    "anchor": "pass",
+    "outside_click": "pass",
+    "reduced_motion": "pass",
+    "overflow": "none",
+    "errors": []
+  }
+]

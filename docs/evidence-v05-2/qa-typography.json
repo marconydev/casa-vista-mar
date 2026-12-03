@@ -1,0 +1,262 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "texts": "identical",
+    "dimensions_delta_px": {
+      "#hero-title": [
+        0,
+        0
+      ],
+      "#intro-title": [
+        0,
+        0
+      ],
+      "#env-title": [
+        0,
+        0
+      ],
+      ".house-facts h3": [
+        0,
+        0
+      ],
+      "#air-title": [
+        0,
+        0
+      ],
+      "#region-title": [
+        0,
+        0
+      ],
+      "#feedback-title": [
+        0,
+        0
+      ],
+      ".scene-caption h2": [
+        0,
+        0
+      ],
+      "#final-title": [
+        0,
+        0
+      ]
+    },
+    "masked_entrance": "passed",
+    "reverse_no_replay": "passed",
+    "caption_scrub_reverse": "passed",
+    "reduced_motion": "passed",
+    "menu_escape": "passed",
+    "overflow": "none",
+    "errors": []
+  },
+  {
+    "viewport": [
+      1280,
+      800
+    ],
+    "texts": "identical",
+    "dimensions_delta_px": {
+      "#hero-title": [
+        0,
+        0
+      ],
+      "#intro-title": [
+        0,
+        0
+      ],
+      "#env-title": [
+        0,
+        0
+      ],
+      ".house-facts h3": [
+        0,
+        0
+      ],
+      "#air-title": [
+        0,
+        0
+      ],
+      "#region-title": [
+        0,
+        0
+      ],
+      "#feedback-title": [
+        0,
+        0
+      ],
+      ".scene-caption h2": [
+        0,
+        0
+      ],
+      "#final-title": [
+        0,
+        0
+      ]
+    },
+    "masked_entrance": "passed",
+    "reverse_no_replay": "passed",
+    "caption_scrub_reverse": "passed",
+    "reduced_motion": "passed",
+    "menu_escape": "passed",
+    "overflow": "none",
+    "errors": []
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "texts": "identical",
+    "dimensions_delta_px": {
+      "#hero-title": [
+        0,
+        0
+      ],
+      "#intro-title": [
+        0,
+        0
+      ],
+      "#env-title": [
+        0,
+        0
+      ],
+      ".house-facts h3": [
+        0,
+        0
+      ],
+      "#air-title": [
+        0,
+        0
+      ],
+      "#region-title": [
+        0,
+        0
+      ],
+      "#feedback-title": [
+        0,
+        0
+      ],
+      ".scene-caption h2": [
+        0,
+        0
+      ],
+      "#final-title": [
+        0,
+        0
+      ]
+    },
+    "masked_entrance": "passed",
+    "reverse_no_replay": "passed",
+    "caption_scrub_reverse": "passed",
+    "reduced_motion": "passed",
+    "menu_escape": "passed",
+    "overflow": "none",
+    "errors": []
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "texts": "identical",
+    "dimensions_delta_px": {
+      "#hero-title": [
+        0,
+        0
+      ],
+      "#intro-title": [
+        0,
+        0
+      ],
+      "#env-title": [
+        0,
+        0
+      ],
+      ".house-facts h3": [
+        0,
+        0
+      ],
+      "#air-title": [
+        0,
+        0
+      ],
+      "#region-title": [
+        0,
+        0
+      ],
+      "#feedback-title": [
+        0,
+        0
+      ],
+      ".scene-caption h2": [
+        0,
+        0
+      ],
+      "#final-title": [
+        0,
+        0
+      ]
+    },
+    "masked_entrance": "passed",
+    "reverse_no_replay": "passed",
+    "caption_scrub_reverse": "passed",
+    "reduced_motion": "passed",
+    "menu_escape": "passed",
+    "overflow": "none",
+    "errors": []
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "texts": "identical",
+    "dimensions_delta_px": {
+      "#hero-title": [
+        0,
+        0
+      ],
+      "#intro-title": [
+        0,
+        0
+      ],
+      "#env-title": [
+        0,
+        0
+      ],
+      ".house-facts h3": [
+        0,
+        0
+      ],
+      "#air-title": [
+        0,
+        0
+      ],
+      "#region-title": [
+        0,
+        0
+      ],
+      "#feedback-title": [
+        0,
+        0
+      ],
+      ".scene-caption h2": [
+        0,
+        0
+      ],
+      "#final-title": [
+        0,
+        0
+      ]
+    },
+    "masked_entrance": "passed",
+    "reverse_no_replay": "passed",
+    "caption_scrub_reverse": "passed",
+    "reduced_motion": "passed",
+    "menu_escape": "passed",
+    "overflow": "none",
+    "errors": []
+  }
+]

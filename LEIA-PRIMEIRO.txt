@@ -1,0 +1,7 @@
+CASA VISTA MAR 360 — V05.9 — CORRECAO GLOBAL
+Para atualizar V05.8, encerre Vite, faca backup e extraia o ZIP de atualizacao na raiz existente.
+Execute npm run dev -- --port 5174 --strictPort e abra http://127.0.0.1:5174.
+A reserva demonstrativa agora integra a pagina principal. Nao ha consulta ou envio real.
+O predev tenta baixar a foto licenciada de Jacuma. Se falhar, a pagina tenta a fonte externa.
+Sem reinstalar dependencias. Previa alternativa: ABRIR-PREVIEW.cmd.
+Documentacao: docs/V05.9-CORRECOES.md. Nao publicar.

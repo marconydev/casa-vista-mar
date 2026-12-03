@@ -1,0 +1,66 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "video_mask_pixels_changed": true,
+    "video_current_time": [
+      0.643878,
+      1.471174
+    ],
+    "reserve_dialog": true,
+    "aerial_thumbnails": true,
+    "regional_network_fallback": true,
+    "reduced_motion": true,
+    "pageerrors": []
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "video_mask_pixels_changed": true,
+    "video_current_time": [
+      0.595766,
+      1.379904
+    ],
+    "reserve_dialog": true,
+    "aerial_thumbnails": true,
+    "regional_network_fallback": true,
+    "reduced_motion": true,
+    "pageerrors": []
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "video_mask_pixels_changed": true,
+    "video_current_time": [
+      0.721476,
+      1.580488
+    ],
+    "reserve_dialog": true,
+    "aerial_thumbnails": true,
+    "regional_network_fallback": true,
+    "reduced_motion": true,
+    "pageerrors": []
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "video_mask_pixels_changed": true,
+    "video_current_time": [
+      0.839569,
+      1.60593
+    ],
+    "reserve_dialog": true,
+    "aerial_thumbnails": true,
+    "regional_network_fallback": true,
+    "reduced_motion": true,
+    "pageerrors": []
+  }
+]

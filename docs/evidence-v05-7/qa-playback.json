@@ -1,0 +1,30 @@
+[
+  {
+    "file": "arrival.mp4",
+    "selector": ".hero video",
+    "start": 0.89392,
+    "end": 1.679943,
+    "paused_reduced_motion": true
+  },
+  {
+    "file": "pool.mp4",
+    "selector": ".video-type-media video",
+    "start": 0.45358,
+    "end": 1.066734,
+    "paused_reduced_motion": true
+  },
+  {
+    "file": "house.mp4",
+    "selector": ".photo-entry video",
+    "start": 0.530911,
+    "end": 1.15285,
+    "paused_reduced_motion": true
+  },
+  {
+    "file": "evening.mp4",
+    "selector": ".final-frame video",
+    "start": 0.274369,
+    "end": 0.7707,
+    "paused_reduced_motion": true
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "casa-vista-mar-360",
+  "version": "0.5.11",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit --noUnusedLocals --noUnusedParameters",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "playwright test",
+    "predev": "node scripts/baixar-jacuma.mjs"
+  },
+  "dependencies": {
+    "gsap": "3.13.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.52.0",
+    "@types/react": "19.1.0",
+    "@types/react-dom": "19.1.0",
+    "typescript": "5.8.3",
+    "vite": "6.3.5"
+  }
+}

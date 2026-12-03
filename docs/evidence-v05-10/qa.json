@@ -1,0 +1,350 @@
+[
+  {
+    "width": 1877,
+    "height": 791,
+    "font": true,
+    "horizontal": false,
+    "overflow": false,
+    "spreads": [
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          697,
+          296,
+          296
+        ],
+        "imageHeights": [
+          545,
+          222,
+          222
+        ]
+      },
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          697,
+          296,
+          296
+        ],
+        "imageHeights": [
+          545,
+          222,
+          222
+        ]
+      },
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          697,
+          296,
+          296
+        ],
+        "imageHeights": [
+          545,
+          222,
+          222
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "font": true,
+    "horizontal": false,
+    "overflow": false,
+    "spreads": [
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          662,
+          282,
+          282
+        ],
+        "imageHeights": [
+          518,
+          211,
+          211
+        ]
+      },
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          662,
+          282,
+          282
+        ],
+        "imageHeights": [
+          518,
+          211,
+          211
+        ]
+      },
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          662,
+          282,
+          282
+        ],
+        "imageHeights": [
+          518,
+          211,
+          211
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "font": true,
+    "horizontal": false,
+    "overflow": false,
+    "spreads": [
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          589,
+          250,
+          250
+        ],
+        "imageHeights": [
+          460,
+          188,
+          188
+        ]
+      },
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          589,
+          250,
+          250
+        ],
+        "imageHeights": [
+          460,
+          188,
+          188
+        ]
+      },
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          589,
+          250,
+          250
+        ],
+        "imageHeights": [
+          460,
+          188,
+          188
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "font": true,
+    "horizontal": false,
+    "overflow": false,
+    "spreads": [
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          471,
+          200,
+          200
+        ],
+        "imageHeights": [
+          368,
+          150,
+          150
+        ]
+      },
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          471,
+          200,
+          200
+        ],
+        "imageHeights": [
+          368,
+          150,
+          150
+        ]
+      },
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          471,
+          200,
+          200
+        ],
+        "imageHeights": [
+          368,
+          150,
+          150
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "font": true,
+    "horizontal": false,
+    "overflow": false,
+    "spreads": [
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          353,
+          150,
+          150
+        ],
+        "imageHeights": [
+          276,
+          113,
+          113
+        ]
+      },
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          353,
+          150,
+          150
+        ],
+        "imageHeights": [
+          276,
+          113,
+          113
+        ]
+      },
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          353,
+          150,
+          150
+        ],
+        "imageHeights": [
+          276,
+          113,
+          113
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "font": true,
+    "horizontal": false,
+    "overflow": false,
+    "spreads": [
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          346,
+          167,
+          167
+        ],
+        "imageHeights": [
+          260,
+          125,
+          125
+        ]
+      },
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          346,
+          167,
+          167
+        ],
+        "imageHeights": [
+          260,
+          125,
+          125
+        ]
+      },
+      {
+        "figures": 3,
+        "overlap": false,
+        "supportEqual": true,
+        "contained": true,
+        "imageWidths": [
+          346,
+          167,
+          167
+        ],
+        "imageHeights": [
+          260,
+          125,
+          125
+        ]
+      }
+    ],
+    "errors": []
+  }
+]

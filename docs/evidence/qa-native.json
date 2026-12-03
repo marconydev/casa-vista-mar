@@ -1,0 +1,97 @@
+[
+  {
+    "mode": "poster-only; isolated document",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll_expansion": [
+      0.0,
+      0.6104,
+      1.0,
+      0.2439
+    ],
+    "font": "loaded",
+    "gallery": "horizontal",
+    "hotspots": "3 passed",
+    "reduced_motion": "passed",
+    "overflow": "none",
+    "page_errors": []
+  },
+  {
+    "mode": "poster-only; isolated document",
+    "viewport": [
+      1280,
+      800
+    ],
+    "scroll_expansion": [
+      0.00018,
+      0.60994,
+      1.0,
+      0.24408
+    ],
+    "font": "loaded",
+    "gallery": "horizontal",
+    "hotspots": "3 passed",
+    "reduced_motion": "passed",
+    "overflow": "none",
+    "page_errors": []
+  },
+  {
+    "mode": "poster-only; isolated document",
+    "viewport": [
+      1024,
+      768
+    ],
+    "scroll_expansion": [
+      0.00069,
+      0.61044,
+      1.0,
+      0.24429
+    ],
+    "font": "loaded",
+    "gallery": "horizontal",
+    "hotspots": "3 passed",
+    "reduced_motion": "passed",
+    "overflow": "none",
+    "page_errors": []
+  },
+  {
+    "mode": "poster-only; isolated document",
+    "viewport": [
+      768,
+      1024
+    ],
+    "scroll_expansion": [
+      0.0,
+      0.61023,
+      1.0,
+      0.24381
+    ],
+    "font": "loaded",
+    "gallery": "horizontal",
+    "hotspots": "3 passed",
+    "reduced_motion": "passed",
+    "overflow": "none",
+    "page_errors": []
+  },
+  {
+    "mode": "poster-only; isolated document",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll_expansion": [
+      0.0,
+      0.61018,
+      1.0,
+      0.24288
+    ],
+    "font": "loaded",
+    "gallery": "vertical",
+    "hotspots": "3 passed",
+    "reduced_motion": "passed",
+    "overflow": "none",
+    "page_errors": []
+  }
+]

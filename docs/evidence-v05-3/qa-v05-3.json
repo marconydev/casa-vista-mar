@@ -1,0 +1,67 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "gallery_mask": "passed",
+    "video_text_svg_bounds": "passed",
+    "scrub_reverse": "passed",
+    "menu_escape": "passed",
+    "reduced_motion": "passed",
+    "overflow": "none",
+    "errors": []
+  },
+  {
+    "viewport": [
+      1280,
+      800
+    ],
+    "gallery_mask": "passed",
+    "video_text_svg_bounds": "passed",
+    "scrub_reverse": "passed",
+    "menu_escape": "passed",
+    "reduced_motion": "passed",
+    "overflow": "none",
+    "errors": []
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "gallery_mask": "passed",
+    "video_text_svg_bounds": "passed",
+    "scrub_reverse": "passed",
+    "menu_escape": "passed",
+    "reduced_motion": "passed",
+    "overflow": "none",
+    "errors": []
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "gallery_mask": "passed",
+    "video_text_svg_bounds": "passed",
+    "scrub_reverse": "passed",
+    "menu_escape": "passed",
+    "reduced_motion": "passed",
+    "overflow": "none",
+    "errors": []
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "gallery_mask": "passed",
+    "video_text_svg_bounds": "passed",
+    "scrub_reverse": "passed",
+    "menu_escape": "passed",
+    "reduced_motion": "passed",
+    "overflow": "none",
+    "errors": []
+  }
+]
